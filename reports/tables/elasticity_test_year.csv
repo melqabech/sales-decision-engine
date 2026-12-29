@@ -1,0 +1,15 @@
+dept,spec,elasticity,se,n
+FOODS_1,"2. Même produit, même magasin",-0.778900649171115,0.6200970978774457,101088
+FOODS_1,"4. + même produit, même semaine, entre magasins",-0.9188517580006075,0.4525557400781897,95436
+FOODS_2,"2. Même produit, même magasin",-1.9082138920089728,0.48031920702330994,184490
+FOODS_2,"4. + même produit, même semaine, entre magasins",-1.543707811231249,0.5471309606419344,173170
+FOODS_3,"2. Même produit, même magasin",-1.0722848156065499,0.3336069850732148,384527
+FOODS_3,"4. + même produit, même semaine, entre magasins",-0.0754888292656825,0.15430999688790412,351449
+HOBBIES_1,"2. Même produit, même magasin",-1.4843862436408002,0.2854705867908599,194536
+HOBBIES_1,"4. + même produit, même semaine, entre magasins",0.09753119256423967,0.20230740386381685,189856
+HOBBIES_2,"2. Même produit, même magasin",-0.7039109079351487,0.3897684568473793,69683
+HOBBIES_2,"4. + même produit, même semaine, entre magasins",0.34534290985768273,0.31929633708776833,68642
+HOUSEHOLD_1,"2. Même produit, même magasin",-0.5764235084644226,0.19237187916651424,248377
+HOUSEHOLD_1,"4. + même produit, même semaine, entre magasins",0.10724499835161684,0.12662634972321982,239211
+HOUSEHOLD_2,"2. Même produit, même magasin",-0.8679176957878586,0.2692821555449911,240911
+HOUSEHOLD_2,"4. + même produit, même semaine, entre magasins",0.023033907280259492,0.15388315220415782,228367
